@@ -1,0 +1,8 @@
+SET x 10
+SET y 11
+SET x 2
+DEL x
+SET x 11
+SET z 13
+SET gh 5
+DEL gh
